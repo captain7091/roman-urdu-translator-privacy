@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Roman Urdu Translator</title>
+<style>
+  :root {
+    --ink: #16241f;
+    --soft: #4a5c55;
+    --rule: #dde6e2;
+    --green: #10543F;
+    --paper: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #e8efec;
+      --soft: #a4b5ae;
+      --rule: #2a3a34;
+      --green: #6fd3ad;
+      --paper: #111714;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 20px 72px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  header { padding: 56px 0 8px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--soft); margin: 0 0 4px; }
+  .date { color: var(--soft); font-size: 0.92rem; margin: 0; }
+  h2 {
+    font-size: 1.12rem; margin: 2.4rem 0 0.6rem; letter-spacing: -0.005em;
+    padding-top: 1.4rem; border-top: 1px solid var(--rule);
+  }
+  p, li { color: var(--ink); }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.35rem 0; }
+  .lede {
+    font-size: 1.12rem; border-left: 3px solid var(--green);
+    padding: 0.1rem 0 0.1rem 1rem; margin: 1.8rem 0 0;
+  }
+  a { color: var(--green); }
+  code {
+    font: 0.86em/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: rgba(125,125,125,0.14); padding: 0.15em 0.4em; border-radius: 4px;
+  }
+  footer {
+    margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid var(--rule);
+    color: var(--soft); font-size: 0.92rem;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+  th, td { border: 1px solid var(--rule); padding: 0.5rem 0.65rem; text-align: left; vertical-align: top; }
+  th { background: rgba(125,125,125,0.08); }
+  blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--rule); color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+<header><h1>Privacy Policy — Roman Urdu Translator</h1>
+<p class="date"><strong>Last updated:</strong> December 13, 2026</p></header>
+<p>Roman Urdu Translator ("the App", "we", "our") is a mobile application that translates between Roman Urdu and English, and offers three tools that work entirely on your device: an Urdu Script converter, an Urdu Keyboard and an Urdu–English Dictionary (see section 7). Translation has two modes:</p>
+<ul><li><strong>Online</strong> (the default): your text is sent over the internet to an AI translation service, which returns the translation.</li><li><strong>Offline</strong> (optional): if you choose to download the offline model from inside the App, translation runs on your device with no network connection.</li></ul>
+<p>The mode in use is always shown on screen and you can switch at any time.</p>
+<p>This Privacy Policy explains what information the App handles, how it is used, and your rights.</p>
+<h2>1. Summary</h2>
+<ul><li>In <strong>Online</strong> mode, the text you type is sent through our translation relay to an AI provider (Google Gemini, or Groq as a backup) to be translated</li><li>In <strong>Offline</strong> mode, text is processed <strong>only on your device</strong></li><li>We do <strong>not</strong> store your text or translations, and we keep no translation history</li><li>We do <strong>not</strong> require an account, and we do not collect your name, email, phone number or location</li><li>We do <strong>not</strong> use analytics, advertising, or tracking tools</li><li>A random install ID is sent with online requests <strong>only</strong> to limit how many translations one phone can make per minute</li><li>The <strong>Urdu Keyboard</strong>, <strong>Urdu Script</strong> and <strong>Dictionary</strong> tools work offline: what you type in them never leaves your device and is not saved</li></ul>
+<h2>2. Information We Do Not Collect</h2>
+<p>We do <strong>not</strong> collect:</p>
+<ul><li>Name, email, phone number, or account details</li><li>Location data</li><li>Contacts, photos, files, or messages</li><li>Advertising IDs or hardware identifiers</li><li>Usage analytics or behavioral data</li><li>Translation history</li></ul>
+<h2>3. Online Mode</h2>
+<p>When you translate in Online mode:</p>
+<ul><li><strong>What is sent:</strong> the text you typed, the translation direction (to English or to Roman Urdu), and a random install ID (see Section 4). Nothing else.</li><li><strong>Where it goes:</strong> to our translation relay, a small service we run on Cloudflare Workers. The relay passes your text to <strong>Google's Gemini API</strong>, or, if Gemini is unavailable, to <strong>Groq's API</strong>, and returns the translation to you.</li><li><strong>What the relay keeps:</strong> nothing. It does not write your text, the translation, or the install ID to any storage or log. The only thing it holds is a short-lived counter per install ID and per IP address, used to enforce a per-minute rate limit, which expires on its own within minutes.</li><li><strong>What the AI providers do:</strong> Google and Groq process the text to produce the translation, under their own terms: the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, and <a href="https://groq.com/privacy-policy/">Groq's Privacy Policy</a>. The App uses the free tier of these services; <strong>Google may use content submitted through the free tier of the Gemini API to improve its products.</strong></li><li><strong>Encryption:</strong> all of this travels over encrypted HTTPS connections.</li></ul>
+<p>If you would rather no text leave your device, download the offline model and use <strong>Offline</strong> mode.</p>
+<p>If an online translation fails and the offline model is installed, the App translates with the offline model instead and tells you so on screen. Nothing is sent anywhere while <strong>Offline</strong> is selected.</p>
+<h2>4. Random Install ID</h2>
+<p>The App creates a random number the first time it runs and stores it on your device. It is sent with online translation requests so the relay can limit how many requests one phone makes per minute, which keeps the free service available for everyone.</p>
+<ul><li>It is not derived from your device hardware, phone number, accounts, or advertising ID.</li><li>It is not used to track you, build a profile, or link your translations together, and it is not stored on our side.</li><li>It is deleted when you uninstall the App or clear its data.</li></ul>
+<h2>5. Offline Mode and the Offline Model Download</h2>
+<p>The offline model is <strong>not</strong> part of the installation. If you tap <strong>Download</strong> in the Offline tab, the App downloads the model files (about 81 MB) from GitHub, where they are publicly hosted. Like any download, this request reveals your IP address to GitHub (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>). No text or personal information is sent with it.</p>
+<p>Once downloaded, Offline mode processes your text <strong>on your device only</strong>, without sending data to the internet. You can delete the model at any time from the Offline tab.</p>
+<h2>6. Text Shared From Other Apps</h2>
+<p>The App adds a <strong>Translate</strong> option to the text-selection menu of other apps. When you choose it, the selected text is passed to the App and translated in whichever mode is selected, exactly as if you had typed it. The App only receives text you explicitly select and send to it.</p>
+<h2>7. Urdu Keyboard, Urdu Script and Dictionary</h2>
+<p>These three tools run entirely on your device and make no network connection:</p>
+<ul><li><strong>Urdu Keyboard.</strong> If you turn it on in your phone's settings, it converts the Roman Urdu you type, in any app, into Urdu script. Like every keyboard, it receives the keys you press, and Android shows a standard warning that a keyboard can collect what you type. This keyboard does not store, log, or send anything you type. The conversion happens in memory, word by word, and is gone once the word is entered. In password, email and web-address fields it does not convert at all. The only thing it saves is whether you last chose Urdu or English.</li><li><strong>Urdu Script</strong> converts text you type on that screen into Urdu script. Nothing is saved.</li><li><strong>Dictionary</strong> looks words up in a word list built into the App. Your searches are not saved or sent anywhere. The meanings come from Wiktionary and the word frequencies from FrequencyWords by Hermit Dave, both used under the Creative Commons Attribution-ShareAlike 4.0 licence.</li></ul>
+<h2>8. Clipboard Access</h2>
+<p>If you use the <strong>Copy</strong> feature, the App places the translated text into your device clipboard using your phone's standard system function. The App does not read your clipboard.</p>
+<h2>9. Internet and Network Access</h2>
+<p>The App requests the <code>INTERNET</code> permission, used for:</p>
+<ul><li>sending text to our translation relay in Online mode,</li><li>downloading the offline model when you ask for it,</li><li>checking Google Play for app updates.</li></ul>
+<p>The App does not send analytics, crash reports, or telemetry.</p>
+<h2>10. Data Storage</h2>
+<p>On your device, the App stores only the random install ID, the keyboard's Urdu/English choice and, if you downloaded it, the offline model. Text and translations exist only while visible in the App and are not saved.</p>
+<h2>11. Children's Privacy</h2>
+<p>The App is not directed at children under 13, and we do not knowingly collect personal information from anyone.</p>
+<h2>12. Third-Party Services</h2>
+<ul><li><strong>Cloudflare</strong> (hosts our translation relay)</li><li><strong>Google Gemini API</strong> and <strong>Groq API</strong> (produce online translations)</li><li><strong>GitHub</strong> (hosts the offline model download)</li><li><strong>Google Play</strong> (app updates)</li></ul>
+<p>The App does not integrate third-party analytics, advertising networks, or social login providers.</p>
+<h2>13. Data Security</h2>
+<p>Text sent in Online mode travels over HTTPS and is not stored by us. In Offline mode it never leaves your device. We recommend keeping your device secure with a screen lock and an updated operating system.</p>
+<h2>14. Your Rights</h2>
+<p>We keep no personal data, so there is nothing for us to access, correct, or delete. Text processed by Google or Groq is handled under their own policies, linked above. To keep all text on your device, use Offline mode. Uninstalling the App removes the install ID and the offline model.</p>
+<h2>15. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Changes will be posted with a new "Last updated" date. Continued use of the App after changes means you accept the updated policy.</p>
+<h2>16. Contact Us</h2>
+<p><strong>Email:</strong> uinam5434@gmail.com</p>
+<p><strong>App name:</strong> Roman Urdu Translator <strong>Package name:</strong> com.romanurdu.roman_urdu_translator</p>
+<h2>17. Google Play Data Safety Summary</h2>
+<table><thead><tr><th>Question</th><th>Answer</th></tr></thead><tbody><tr><td>Does your app collect or share user data?</td><td><strong>Yes</strong> — in Online mode</td></tr><tr><td>What data?</td><td><strong>App activity → Other user-generated content</strong> (the text to translate); <strong>Device or other IDs</strong> (the random install ID)</td></tr><tr><td>Collected or shared?</td><td>Text: <strong>shared</strong> with Google / Groq for processing. Install ID: <strong>collected</strong>, processed ephemerally for rate limiting</td></tr><tr><td>Purpose</td><td>Text: app functionality. Install ID: fraud prevention, security (rate limiting)</td></tr><tr><td>Processed ephemerally?</td><td><strong>Yes</strong> — neither is stored by us</td></tr><tr><td>Required or optional?</td><td><strong>Optional</strong> — Offline mode sends nothing</td></tr><tr><td>Encrypted in transit?</td><td><strong>Yes</strong> (HTTPS)</td></tr><tr><td>Can users request deletion?</td><td><strong>Not applicable</strong> — nothing is retained by us</td></tr><tr><td>Designed for children?</td><td><strong>No</strong></td></tr></tbody></table>
+</main>
+</body>
+</html>
